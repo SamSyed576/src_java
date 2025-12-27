@@ -8,7 +8,7 @@ public class Demo {
 		{
 			for(int j=0;j<4;j++)
 			{
-				nums[i][j]=(int)Math.random()*100;
+				nums[i][j]=(int)(Math.random()*100); //to generate random numebers we have to put Math.random inside the brackets to perform typecasting
 				System.out.println(nums[i][j]);
 			}
 			System.out.println();
