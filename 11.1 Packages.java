@@ -13,9 +13,6 @@ public class Calc
 	}
 }
 
-
-
-
 package tools;
 
 public class AdvCalc extends Calc
